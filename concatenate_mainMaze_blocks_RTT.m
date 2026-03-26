@@ -14,11 +14,11 @@ for mb = 1:length(idx_mainMaze_blocks)
 
 end
 
-%% Remove any aborted trials
-% if any([selectedTrials(:).choice] == 'nil')
-if any(strcmp([concatenated_trials(:).choice], 'nil'))
-    index = strcmp([concatenated_trials(:).choice], 'nil');
-    concatenated_trials(index) = [];
-end
+% %% Remove any aborted trials
+% % if any([selectedTrials(:).choice] == 'nil')
+% if any(strcmp([concatenated_trials(:).choice], 'ni l'))
+%     index = strcmp([concatenated_trials(:).choice], 'nil');
+%     concatenated_trials(index) = [];
+% end
 
 end
